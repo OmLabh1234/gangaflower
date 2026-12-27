@@ -2207,4 +2207,9 @@ ul.location_icon span {
         height: 230px;
     }
 }
+.Gallery-box .hoverle,
+.Gallery-box .hoverle a {
+   cursor: pointer;
+}
+
 
