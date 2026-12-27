@@ -206,35 +206,34 @@
       </div> -->
       <!-- end plant -->
       <!-- about -->
-      <div id="about" class="about">
+       <div id="about" class="about">
+      <div class="container">
+         <div class="about-card">
+            <div class="titlepage text-center">
+               <h2>About US</h2>
+            </div>
+            <p class="about-lead">
+               We are professional wedding flower decorators located in the Gurugram Road, Badshahpur area. We provide wedding flower decoration services at pocket-friendly rates, making your celebrations memorable with trendy and classy themes. Our passion reflects in our work, with a focus on unique and elegant marriage decor.
+            </p>
+            <div class="about-tags">
+               <span>Wedding Flower Decoration</span>
+               <span>Pre-Wedding Functions</span>
+               <span>Theme Events</span>
+               <span>Home Decoration</span>
+               <span>Stage Decoration</span>
+               <span>Devotional Decoration</span>
+               <span>Car Decoration</span>
+            </div>
+            <p class="about-lead mb-0">
+               We serve across Gurugram, Delhi, and NCR. Whether it is a wedding, birthday, or special occasion, fresh flowers bring warmth, beauty, and a vibrant look to every event.
+            </p>
+         </div>
+      </div>
+     </div>
+
+      <!-- <div id="about" class="about">
          <div class="container">
             <div class="row">
-               <!-- <div class="col-xl-6 col-lg-6 col-md-6 col-sm-12">
-                  <div class="col-xl-12 col-lg-12 col-md-12 col-sm-12">
-                     <div class="about-box">
-                        <h2>50</h2>
-                        <div class="white-bg">
-                           <span>Satisfaction</span> 
-                        </div>
-                     </div>
-                  </div>
-                  <div class="col-xl-12 col-lg-12 col-md-12 col-sm-12">
-                     <div class="about-box">
-                        <h2>50</h2>
-                        <div class="white-bg">
-                           <span>Free Delivery</span> 
-                        </div>
-                     </div>
-                  </div>
-                  <div class="col-xl-12 col-lg-12 col-md-12 col-sm-12">
-                     <div class="about-box">
-                        <h2>50</h2>
-                        <div class="white-bg">
-                           <span>Store Locators</span> 
-                        </div>
-                     </div>
-                  </div>
-               </div> -->
                <div class="col-xl-12 col-lg-12 col-md-12 col-sm-12">
                   <div class="about-box">
                      <div class="titlepage">
@@ -246,15 +245,15 @@
                            Flowers are symbol of love and beauty so it is used in all occasion whether it birthday, marriage or any other occasions or events. Flower gives an innovative and fresh look to all parties.
                            
                            </span> 
-                        <!-- < div class="read-more">
+                        < div class="read-more">
                            <a  href="#">Read More</a>
-                        </div> -->
+                        </div>
                      </div>
                   </div>
                </div>
             </div>
          </div>
-      </div>
+      </div> -->
       <!-- end about -->
       <!--Gallery -->
       <div id="gallery" class="Gallery">
@@ -387,7 +386,7 @@
                <p>Planning a wedding, celebration or special event? Talk to Ganga Flowers for beautiful floral decorations across Gurugram, Delhi and NCR.</p>
             </div>
             <div class="row align-items-stretch">
-               <div class="col-lg-12 col-md-12 mb-4">
+               <div class="col-lg-6 col-md-12 mb-4">
                   <div class="contact-panel">
                      <h3>Contact Ganga Flowers</h3>
                      <p class="panel-intro">We would be happy to discuss your decoration requirements and help make your occasion memorable.</p>
@@ -409,7 +408,7 @@
                      </div>
                   </div>
                </div>
-               <div class="col-lg-6 col-md-12 mb-4 d-none">
+               <div class="col-lg-6 col-md-12 mb-4">
                   <div class="contact-card-image">
                      <img src="images/ganga_flowers/visiting_card1_on_home.jpeg" alt="Ganga Flowers visiting card and contact details" loading="lazy"/>
                      <p>Keep our contact details handy for your upcoming event.</p>
@@ -454,12 +453,28 @@
             </div>
             <div class="copyright">
                <div class="container">
-                  <p>Copyright © Ganga Flowers 2022</p>
+                  <p>Copyright © Ganga Flowers <span id="copyright-year"></span></p>
                </div>
             </div>
          </div>
       </footer>
       <!-- end footer -->
+       <!-- Gallery Image Modal -->
+      <div class="modal fade" id="galleryModal" tabindex="-1" role="dialog" aria-labelledby="galleryModalLabel" aria-hidden="true">
+         <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
+            <div class="modal-content" style="border-radius: 14px; overflow: hidden;">
+               <div class="modal-header">
+                  <h5 class="modal-title" id="galleryModalLabel">Ganga Flowers Gallery</h5>
+                  <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                     <span aria-hidden="true">&times;</span>
+                  </button>
+               </div>
+               <div class="modal-body text-center bg-dark p-2">
+                  <img id="galleryModalImg" src="" alt="Gallery preview" class="img-fluid" style="max-height: 75vh; object-fit: contain;">
+               </div>
+            </div>
+         </div>
+      </div>
       <!-- Javascript files-->
       <script src="js/jquery.min.js"></script>
       <script src="js/popper.min.js"></script>
@@ -472,6 +487,28 @@
       <!-- javascript --> 
       <script src="js/owl.carousel.js"></script>
       <script src="https:cdnjs.cloudflare.com/ajax/libs/fancybox/2.1.5/jquery.fancybox.min.js"></script>
+      <script>
+         $(document).ready(function () {
+            $('#gallery').on('click', '.Gallery-box a', function (e) {
+               e.preventDefault();
+               var imgSrc = $(this).attr('href');
+               var imgAlt = $(this).closest('.Gallery-box').find('img').attr('alt') || 'Gallery preview';
+               $('#galleryModalImg').attr({ src: imgSrc, alt: imgAlt });
+               $('#galleryModal').modal('show');
+            });
+
+            $('.zoom').hover(
+               function () { $(this).addClass('transition'); },
+               function () { $(this).removeClass('transition'); }
+            );
+         });
+      </script>
+
+      <script>
+         document.getElementById("copyright-year").textContent = new Date().getFullYear();
+      </script>
+
+      
       <script>
          $(document).ready(function(){
          $(".fancybox").fancybox({
