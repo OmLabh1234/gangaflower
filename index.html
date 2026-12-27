@@ -345,27 +345,83 @@
       </div>
       <!-- end Gallery -->
       <!--contact -->
-      <div id="contact" class="contact">
+      <section id="contact" class="contact-section">
+         <style>
+            .contact-section { padding: 75px 0; background: linear-gradient(135deg, #f7fbf5 0%, #fff 55%, #f1f7ed 100%); }
+            .contact-section .contact-heading { text-align: center; margin-bottom: 42px; }
+            .contact-section .contact-heading h2 { color: #1f2b1c; font-size: 36px; font-weight: 700; margin-bottom: 12px; }
+            .contact-section .contact-heading p { color: #667260; max-width: 650px; margin: 0 auto; line-height: 1.7; }
+            .contact-panel, .contact-card-image {
+               height: 100%; padding: 32px; background: #fff; border: 1px solid #e7eee2;
+               border-radius: 18px; box-shadow: 0 12px 35px rgba(32, 64, 25, .08);
+            }
+            .contact-panel h3 { color: #24351f; font-size: 23px; font-weight: 700; margin-bottom: 10px; }
+            .contact-panel .panel-intro { color: #71806c; margin-bottom: 22px; line-height: 1.7; }
+            .contact-detail { display: flex; align-items: flex-start; gap: 15px; padding: 16px 0; border-bottom: 1px solid #edf1e9; }
+            .contact-detail:last-of-type { border-bottom: 0; }
+            .contact-detail .detail-icon {
+               flex: 0 0 42px; width: 42px; height: 42px; border-radius: 12px;
+               display: flex; align-items: center; justify-content: center;
+               color: #fff; background: #39852c; font-size: 18px;
+            }
+            .contact-detail strong { display: block; color: #293526; margin-bottom: 4px; }
+            .contact-detail span, .contact-detail a { color: #687565; line-height: 1.6; }
+            .contact-detail a:hover { color: #39852c; text-decoration: none; }
+            .contact-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+            .contact-actions a { display: inline-block; padding: 12px 19px; border-radius: 8px; font-weight: 600; text-decoration: none; transition: .2s ease; }
+            .contact-call { background: #39852c; color: #fff !important; }
+            .contact-whatsapp { background: #eaf6e7; color: #287b25 !important; }
+            .contact-actions a:hover { transform: translateY(-2px); }
+            .contact-card-image { display: flex; flex-direction: column; justify-content: center; padding: 18px; }
+            .contact-card-image img { display: block; width: 100%; height: auto; max-height: 440px; object-fit: contain; border-radius: 10px; }
+            .contact-card-image p { color: #71806c; text-align: center; margin: 15px 0 0; }
+            @media (max-width: 767px) {
+               .contact-section { padding: 50px 0; }
+               .contact-panel { padding: 25px 20px; }
+               .contact-section .contact-heading h2 { font-size: 30px; }
+            }
+         </style>
          <div class="container">
-            <div class="row">
-               <div class="col-md-12">
-                  <div class="titlepage">
-                     <h2>Contact Us</h2>
+            <div class="contact-heading">
+               <h2>Get In Touch</h2>
+               <p>Planning a wedding, celebration or special event? Talk to Ganga Flowers for beautiful floral decorations across Gurugram, Delhi and NCR.</p>
+            </div>
+            <div class="row align-items-stretch">
+               <div class="col-lg-6 col-md-12 mb-4">
+                  <div class="contact-panel">
+                     <h3>Contact Ganga Flowers</h3>
+                     <p class="panel-intro">We would be happy to discuss your decoration requirements and help make your occasion memorable.</p>
+                     <div class="contact-detail">
+                        <div class="detail-icon"><i class="fa fa-user"></i></div>
+                        <div><strong>Contact Person</strong><span>Mr. Rajendra Ji</span></div>
+                     </div>
+                     <div class="contact-detail">
+                        <div class="detail-icon"><i class="fa fa-map-marker"></i></div>
+                        <div><strong>Our Location</strong><span>Gurugram Road, Badshahpur, Near Yadav Service Centre</span></div>
+                     </div>
+                     <div class="contact-detail">
+                        <div class="detail-icon"><i class="fa fa-phone"></i></div>
+                        <div><strong>Call Us</strong><span><a href="tel:9871501652">9871501652</a> &nbsp;|&nbsp; <a href="tel:8579837586">8579837586</a></span></div>
+                     </div>
+                     <div class="contact-actions">
+                        <a class="contact-call" href="tel:9871501652"><i class="fa fa-phone"></i> Call Now</a>
+                        <a class="contact-whatsapp" href="https://api.whatsapp.com/send?phone=918579837586" target="_blank" rel="noopener"><i class="fa fa-whatsapp"></i> WhatsApp Us</a>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-lg-6 col-md-12 mb-4">
+                  <div class="contact-card-image">
+                     <img src="images/ganga_flowers/visiting_card1_on_home.jpeg" alt="Ganga Flowers visiting card and contact details" loading="lazy"/>
+                     <p>Keep our contact details handy for your upcoming event.</p>
                   </div>
                </div>
             </div>
-            <div class="row d-none">
-               
-               <div class="col-xl-12 col-lg-12 col-md-12 col-sm-12 mb-5">
-                        <img src="images/ganga_flowers/visiting_card1_on_home.jpeg" height="100%" width="100%" alt="img"/>
-               </div>
-            </div>
          </div>
-      </div>
+      </section>
       <!-- end contact -->
       <!-- footer -->
       <footer>
-         <div id="contact" class="footer">
+         <div class="footer">
             <div class="container">
                <div class="row pdn-top-30 mt-2">
                   <div class="col-md-12 ">
