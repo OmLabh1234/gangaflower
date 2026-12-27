@@ -2212,4 +2212,67 @@ ul.location_icon span {
    cursor: pointer;
 }
 
+   #about.about {
+      position: relative;
+      padding: 80px 0;
+      overflow: hidden;
+   }
+   /* Background image ke upar dark green overlay taaki white text crisp dikhe */
+   #about.about::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(15, 31, 14, 0.72);
+      z-index: 0;
+   }
+   #about.about .container {
+      position: relative;
+      z-index: 1;
+   }
+   #about .about-card {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 36px 40px;
+      border-radius: 16px;
+      background: rgba(18, 34, 17, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(4px);
+   }
+   #about .titlepage h2 {
+      color: #fff;
+      margin-bottom: 18px;
+   }
+   #about .about-lead {
+      color: #f3f7f1;
+      font-size: 16.5px;
+      line-height: 1.8;
+      text-align: left;
+      margin-bottom: 16px;
+   }
+   #about .about-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 18px 0;
+   }
+   #about .about-tags span {
+      font-size: 13px;
+      color: #e6f4e4;
+      background: rgba(57, 133, 44, 0.45);
+      border: 1px solid rgba(173, 224, 165, 0.35);
+      padding: 6px 12px;
+      border-radius: 999px;
+   }
+   @media (max-width: 767px) {
+      #about .about-card {
+         padding: 24px 20px;
+      }
+      #about .about-lead {
+         font-size: 15px;
+         line-height: 1.7;
+      }
+   }
+
+
+
 
